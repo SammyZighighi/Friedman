@@ -1,0 +1,14 @@
+Package: Friedman
+Title: Simplified Friedman Rank Sum Test Analysis
+Version: 0.0.0.9000
+Authors@R: person("Sammy", "Zighighi",
+    email = "sammy.zighighi@gmail.com",
+    role = c("aut", "cre"))
+Description: Provides tools for conducting Friedman rank sum
+    tests and analyzing related groups through a simplified
+    statistical workflow.
+Depends: R (>= 4.0.0)
+Imports:
+    stats
+License: GPL-3
+Encoding: UTF-8
