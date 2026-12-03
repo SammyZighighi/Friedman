@@ -15,3 +15,4 @@ Imports:
     graphics
 License: GPL-3
 Encoding: UTF-8
+Config/roxygen2/version: 8.1.2
