@@ -33,5 +33,17 @@ jobs:
         run: |
           pak::pak(Sys.getenv("GITHUB_REPOSITORY"))
           library(Friedman)
-          print(friedman_report(example_data()))
+
+          x <- example_data()
+          result <- friedman_report(x)
+
+          print(result)
+          print(summary(result))
+          print(friedman_summary(x))
+          print(friedman_effect(x))
+          print(friedman_compare(x))
+
+          pdf(tempfile(fileext = ".pdf"))
+          friedman_plot(x)
+          dev.off()
         shell: Rscript {0}
