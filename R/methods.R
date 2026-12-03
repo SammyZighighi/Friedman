@@ -15,3 +15,21 @@ print.friedman_result <- function(x, ...) {
 
   invisible(x)
 }
+
+#' Summarize Friedman Results
+#'
+#' @param object A friedman_result object.
+#' @param ... Additional arguments.
+#' @return A list of test results and group statistics.
+#' @examples
+#' summary(friedman_report(example_data()))
+#' @export
+summary.friedman_result <- function(object, ...) {
+  list(
+    Statistic = object$statistic,
+    DF = object$df,
+    P_Value = object$p.value,
+    Kendall_W = object$effect,
+    Groups = friedman_summary(object$data)
+  )
+}
