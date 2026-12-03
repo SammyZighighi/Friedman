@@ -10,7 +10,8 @@ Description: Provides tools for conducting Friedman rank sum
 Depends: R (>= 4.0.0)
 Imports:
     stats,
-    utils
+    utils,
+    graphics
 License: GPL-3
 Encoding: UTF-8
 Config/roxygen2/version: 8.1.2
